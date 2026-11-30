@@ -73,7 +73,7 @@
             "open_issues": 16,
             "owner": "nlintz",
             "repo": "TensorFlow-Tutorials",
-            "stars": 6033,
+            "stars": 6034,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:48.866Z"
@@ -94,7 +94,7 @@
             "open_issues": 10,
             "owner": "pkmital",
             "repo": "tensorflow_tutorials",
-            "stars": 5664,
+            "stars": 5665,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:48.866Z"
@@ -266,7 +266,7 @@
                 "open_issues": 35,
                 "owner": "zalandoresearch",
                 "repo": "fashion-mnist",
-                "stars": 12906,
+                "stars": 12908,
                 "topics": [
                   "benchmark",
                   "computer-vision",
@@ -439,11 +439,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T15:05:25Z",
-                "open_issues": 3435,
+                "last_commit": "2026-11-30T19:31:22Z",
+                "open_issues": 3444,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201829,
+                "stars": 201878,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -469,11 +469,11 @@
                 "id": 65600975,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T15:28:03Z",
-                "open_issues": 18730,
+                "last_commit": "2026-11-30T19:40:12Z",
+                "open_issues": 18752,
                 "owner": "pytorch",
                 "repo": "pytorch",
-                "stars": 105739,
+                "stars": 105793,
                 "topics": [
                   "autograd",
                   "deep-learning",
@@ -555,7 +555,7 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T11:27:33Z",
-                "open_issues": 1482,
+                "open_issues": 1491,
                 "owner": "PaddlePaddle",
                 "repo": "Paddle",
                 "stars": 24152,
@@ -611,7 +611,7 @@
                 "open_issues": 839,
                 "owner": "microsoft",
                 "repo": "CNTK",
-                "stars": 17577,
+                "stars": 17579,
                 "topics": [
                   "c-plus-plus",
                   "c-sharp",
@@ -644,7 +644,7 @@
                 "open_issues": 0,
                 "owner": "albumentations-team",
                 "repo": "albumentations",
-                "stars": 15296,
+                "stars": 15295,
                 "topics": [
                   "augmentation",
                   "deep-learning",
@@ -678,7 +678,7 @@
                 "open_issues": 112,
                 "owner": "karpathy",
                 "repo": "char-rnn",
-                "stars": 12149,
+                "stars": 12148,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:59:48.866Z"
@@ -720,7 +720,7 @@
                 "open_issues": 45,
                 "owner": "google-deepmind",
                 "repo": "sonnet",
-                "stars": 9979,
+                "stars": 9978,
                 "topics": [
                   "artificial-intelligence",
                   "deep-learning",
@@ -806,7 +806,7 @@
                 "open_issues": 124,
                 "owner": "google",
                 "repo": "trax",
-                "stars": 8300,
+                "stars": 8299,
                 "topics": [
                   "deep-learning",
                   "deep-reinforcement-learning",
@@ -835,7 +835,7 @@
                 "open_issues": 21,
                 "owner": "harthur",
                 "repo": "brain",
-                "stars": 7983,
+                "stars": 7982,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:59:48.866Z"
@@ -852,11 +852,11 @@
                 "id": 233016299,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-17T18:46:15Z",
-                "open_issues": 550,
+                "last_commit": "2026-11-30T16:35:37Z",
+                "open_issues": 552,
                 "owner": "google",
                 "repo": "flax",
-                "stars": 7371,
+                "stars": 7372,
                 "topics": [
                   "jax"
                 ]
@@ -875,11 +875,11 @@
                 "id": 161133770,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:23:05Z",
-                "open_issues": 406,
+                "last_commit": "2026-11-30T15:48:01Z",
+                "open_issues": 392,
                 "owner": "feast-dev",
                 "repo": "feast",
-                "stars": 7366,
+                "stars": 7370,
                 "topics": [
                   "big-data",
                   "data-engineering",
@@ -907,11 +907,11 @@
                 "id": 161133770,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:23:05Z",
-                "open_issues": 406,
+                "last_commit": "2026-11-30T15:48:01Z",
+                "open_issues": 392,
                 "owner": "feast-dev",
                 "repo": "feast",
-                "stars": 7366,
+                "stars": 7370,
                 "topics": [
                   "big-data",
                   "data-engineering",
@@ -1041,7 +1041,7 @@
                 "open_issues": 91,
                 "owner": "NervanaSystems",
                 "repo": "neon",
-                "stars": 3852,
+                "stars": 3851,
                 "topics": [
                   "deep-learning",
                   "fast",
@@ -1092,11 +1092,11 @@
                 "id": 303705119,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-25T20:52:23Z",
+                "last_commit": "2026-11-30T18:26:06Z",
                 "open_issues": 112,
                 "owner": "lightly-ai",
                 "repo": "lightly",
-                "stars": 3837,
+                "stars": 3838,
                 "topics": [
                   "computer-vision",
                   "contrastive-learning",
@@ -1447,7 +1447,7 @@
                 "open_issues": 36,
                 "owner": "pluskid",
                 "repo": "Mocha.jl",
-                "stars": 1282,
+                "stars": 1283,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:59:48.866Z"
@@ -1851,11 +1851,11 @@
                 "id": 1198539,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:57:27Z",
+                "last_commit": "2026-11-30T19:17:29Z",
                 "open_issues": 18,
                 "owner": "lutzroeder",
                 "repo": "netron",
-                "stars": 33742,
+                "stars": 33750,
                 "topics": [
                   "ai",
                   "coreml",
@@ -1890,10 +1890,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-05-21T15:28:00Z",
-                "open_issues": 64,
+                "open_issues": 63,
                 "owner": "activeloopai",
                 "repo": "deeplake",
-                "stars": 9274,
+                "stars": 9277,
                 "topics": [
                   "agent",
                   "agentic-rag",
@@ -2065,7 +2065,7 @@
                 "open_issues": 107,
                 "owner": "determined-ai",
                 "repo": "determined",
-                "stars": 3245,
+                "stars": 3244,
                 "topics": [
                   "data-science",
                   "deep-learning",
@@ -2129,7 +2129,7 @@
                 "open_issues": 19,
                 "owner": "AMAI-GmbH",
                 "repo": "AI-Expert-Roadmap",
-                "stars": 31368,
+                "stars": 31372,
                 "topics": [
                   "ai",
                   "ai-roadmap",
@@ -2161,7 +2161,7 @@
                 "open_issues": 33,
                 "owner": "ZuzooVn",
                 "repo": "machine-learning-for-software-engineers",
-                "stars": 28880,
+                "stars": 28881,
                 "topics": [
                   "artificial-intelligence",
                   "deep-learning",
@@ -2184,11 +2184,11 @@
                 "id": 149430917,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-05T17:58:11Z",
-                "open_issues": 239,
+                "last_commit": "2026-11-30T17:59:13Z",
+                "open_issues": 232,
                 "owner": "recommenders-team",
                 "repo": "recommenders",
-                "stars": 22017,
+                "stars": 22021,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -2399,7 +2399,7 @@
                 "open_issues": 4,
                 "owner": "chihming",
                 "repo": "awesome-network-embedding",
-                "stars": 2628,
+                "stars": 2630,
                 "topics": [
                   "graph-embeddings",
                   "knowledge-graph",
@@ -2488,7 +2488,7 @@
                 "open_issues": 9,
                 "owner": "erikbern",
                 "repo": "deep-pink",
-                "stars": 834,
+                "stars": 835,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:59:48.866Z"
@@ -2724,7 +2724,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:51:07.823Z",
+    "last_updated": "2026-11-30T19:42:37.455Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
@@ -2736,7 +2736,7 @@
       "open_issues": 90,
       "owner": "ChristosChristofidis",
       "repo": "awesome-deep-learning",
-      "stars": 29245,
+      "stars": 29248,
       "topics": [
         "awesome",
         "awesome-list",
